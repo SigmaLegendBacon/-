@@ -6,7 +6,7 @@ end)
 
 local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/Robojini/Tuturial_UI_Library/main/UI_Template_1"))()
 --[[ 
-В данный момент стоит тема "RJTheme3" ,
+В данный момент стоит тема "RJTheme1" ,
 вы можете использовать другую тему приведённую ниже -
 "RJTheme1"
 "RJTheme2"
