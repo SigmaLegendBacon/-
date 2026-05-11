@@ -1,3 +1,9 @@
+if not game:IsLoaded() then game.Loaded:Wait() end
+pcall(function()
+    -- Отключаем отправку отчетов об ошибках
+    game:GetService("ScriptContext").Error:Connect(function() return end)
+end)
+
 local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/Robojini/Tuturial_UI_Library/main/UI_Template_1"))()
 --[[ 
 В данный момент стоит тема "RJTheme3" ,
